@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LA Genzy Travel – Haji, Umrah & Wisata</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <img src="logo.jpeg" alt="LA Genzy Travel" />
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Beranda</a></li>
+        <li class="dropdown">
+          <a href="#" class="nav-link">Layanan <i class="fas fa-chevron-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="#paket-umrah">Paket Umrah</a></li>
+            <li><a href="#paket-haji">Paket Haji</a></li>
+            <li><a href="#paket-wisata">Paket Wisata</a></li>
+          </ul>
+        </li>
+        <li><a href="#tentang" class="nav-link">Tentang Kami</a></li>
+        <li><a href="#fasilitas" class="nav-link">Fasilitas</a></li>
+        <li><a href="#galeri" class="nav-link">Galeri</a></li>
+        <li><a href="#kontak" class="nav-link">Kontak</a></li>
+      </ul>
+      <a href="https://wa.me/6281234567890" target="_blank" class="btn-nav">
+        <i class="fab fa-whatsapp"></i> Hubungi Kami
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-content">
+      <div class="hero-badge">بِسْمِ اللّهِ الرَّحْمَنِ الرَّحِيْمِ</div>
+      <h1 class="hero-title">
+        <span>LA Genzy</span>
+        <span class="hero-sub">Travel</span>
+      </h1>
+      <p class="hero-tagline">Mitra Terpercaya Perjalanan Haji, Umrah & Wisata Anda</p>
+      <p class="hero-desc">Ibadah penuh makna ke Tanah Suci & petualangan wisata domestik–mancanegara bersama profesional kami</p>
+      <div class="hero-btns">
+        <a href="#paket-umrah" class="btn-primary">Lihat Paket Ibadah</a>
+        <a href="#paket-wisata" class="btn-outline">Explore Wisata</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- KEUNGGULAN -->
+  <section class="keunggulan" id="keunggulan">
+    <div class="container">
+      <div class="keunggulan-grid">
+        <div class="keunggulan-item" data-aos="fade-up" data-delay="0">
+          <div class="keunggulan-icon"><i class="fas fa-shield-alt"></i></div>
+          <h3>Amanah & Terpercaya</h3>
+          <p>Bertanggung jawab penuh menjaga kepercayaan setiap jamaah dan wisatawan</p>
+        </div>
+        <div class="keunggulan-item" data-aos="fade-up" data-delay="100">
+          <div class="keunggulan-icon"><i class="fas fa-book-open"></i></div>
+          <h3>Ibadah & Wisata</h3>
+          <p>Layanan lengkap: Haji, Umrah, wisata domestik hingga mancanegara</p>
+        </div>
+        <div class="keunggulan-item" data-aos="fade-up" data-delay="200">
+          <div class="keunggulan-icon"><i class="fas fa-users"></i></div>
+          <h3>Pendampingan Penuh</h3>
+          <p>Program terstruktur dengan agenda terkontrol dan guide berpengalaman</p>
+        </div>
+        <div class="keunggulan-item" data-aos="fade-up" data-delay="300">
+          <div class="keunggulan-icon"><i class="fas fa-globe"></i></div>
+          <h3>50+ Destinasi</h3>
+          <p>Melayani perjalanan ke 50+ destinasi dalam dan luar negeri</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TENTANG KAMI -->
+  <section class="tentang" id="tentang">
+    <div class="container">
+      <div class="tentang-grid">
+        <div class="tentang-image" data-aos="fade-right">
+          <div class="tentang-img-wrap">
+            <img src="logo.jpeg" alt="LA Genzy Travel" />
+          </div>
+          <div class="tentang-badge-stat">
+            <div class="stat-item">
+              <span class="stat-num" data-count="500">0</span>
+              <span class="stat-label">Jamaah Terkirim</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-count="10">0</span>
+              <span class="stat-label">Tahun Pengalaman</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-count="98">0</span>
+              <span class="stat-label">% Kepuasan</span>
+            </div>
+          </div>
+        </div>
+        <div class="tentang-text" data-aos="fade-left">
+          <div class="section-label">Tentang Travel</div>
+          <h2 class="section-title">LA Genzy Travel<br/>Haji & Umrah</h2>
+          <p>LA Genzy Travel hadir dengan visi dan misi memberikan layanan terbaik perjalanan umrah dan haji. Kami berkomitmen memberikan layanan secara <strong>profesional, amanah, dan sesuai sunnah</strong>.</p>
+          <p>Dengan konsep <strong>Sistem Pendampingan Penuh</strong>, perjalanan Anda bersama kami akan penuh makna dan nilai yang menyentuh hati.</p>
+          <p>Bergabunglah bersama kami. Rasakan perbedaan dalam setiap langkah perjalanan ibadah Anda menuju Tanah Suci.</p>
+          <a href="#kontak" class="btn-primary">Daftar Sekarang</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAKET UMRAH -->
+  <section class="paket" id="paket-umrah">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Layanan Kami</div>
+        <h2 class="section-title">Paket Umrah Pilihan</h2>
+        <p class="section-desc">Pilih paket yang sesuai dengan kebutuhan dan kemampuan Anda</p>
+      </div>
+      <div class="paket-grid" id="paketGrid">
+        <!-- Paket cards will be injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- PAKET HAJI -->
+  <section class="paket paket-haji" id="paket-haji">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Layanan Kami</div>
+        <h2 class="section-title">Paket Haji</h2>
+        <p class="section-desc">Wujudkan impian ke Baitullah bersama LA Genzy Travel</p>
+      </div>
+      <div class="paket-grid" id="hajiGrid">
+        <!-- Haji cards injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- PAKET WISATA -->
+  <section class="paket paket-wisata-section" id="paket-wisata">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Wisata Seru</div>
+        <h2 class="section-title">Paket Wisata Pilihan</h2>
+        <p class="section-desc">Jelajahi keindahan Indonesia & dunia bersama tim profesional kami</p>
+      </div>
+
+      <!-- TABS -->
+      <div class="wisata-tabs">
+        <button class="wisata-tab active" data-tab="domestik">
+          <i class="fas fa-map-marker-alt"></i> Domestik
+        </button>
+        <button class="wisata-tab" data-tab="internasional">
+          <i class="fas fa-globe"></i> Internasional
+        </button>
+        <button class="wisata-tab" data-tab="korporat">
+          <i class="fas fa-building"></i> Korporat / Instansi
+        </button>
+      </div>
+
+      <!-- TAB: DOMESTIK -->
+      <div class="wisata-tab-content active" id="tab-domestik">
+        <div class="paket-grid" id="wisataDomestikGrid"></div>
+      </div>
+
+      <!-- TAB: INTERNASIONAL -->
+      <div class="wisata-tab-content" id="tab-internasional">
+        <div class="paket-grid" id="wisataIntGrid"></div>
+      </div>
+
+      <!-- TAB: KORPORAT -->
+      <div class="wisata-tab-content" id="tab-korporat">
+        <div class="korporat-box">
+          <div class="korporat-icon"><i class="fas fa-handshake"></i></div>
+          <h3>Paket Eksklusif Korporat & Instansi</h3>
+          <p>LA Genzy Travel membuka kerjasama paket wisata eksklusif untuk perusahaan, sekolah, yayasan, dan organisasi. Itinerary disesuaikan sepenuhnya dengan kebutuhan dan anggaran lembaga Anda.</p>
+          <ul class="korporat-list">
+            <li><i class="fas fa-check-circle"></i> Jadwal & destinasi fleksibel sesuai permintaan</li>
+            <li><i class="fas fa-check-circle"></i> Diskon khusus grup 20+ orang</li>
+            <li><i class="fas fa-check-circle"></i> Koordinator grup dedicated</li>
+            <li><i class="fas fa-check-circle"></i> Dokumentasi foto & video profesional</li>
+            <li><i class="fas fa-check-circle"></i> Paket all-inclusive tersedia</li>
+          </ul>
+          <a href="#kontak" class="btn-primary"><i class="fas fa-envelope"></i> Ajukan Penawaran</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FASILITAS -->
+  <section class="fasilitas" id="fasilitas">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Apa yang Anda Dapatkan</div>
+        <h2 class="section-title">Fasilitas Jamaah</h2>
+      </div>
+      <div class="fasilitas-grid">
+        <div class="fasilitas-item" data-aos="zoom-in" data-delay="0">
+          <i class="fas fa-plane-departure"></i>
+          <span>Tiket Pesawat PP</span>
+        </div>
+        <div class="fasilitas-item" data-aos="zoom-in" data-delay="80">
+          <i class="fas fa-hotel"></i>
+          <span>Hotel Bintang 3–5</span>
+        </div>
+        <div class="fasilitas-item" data-aos="zoom-in" data-delay="160">
+          <i class="fas fa-utensils"></i>
+          <span>Konsumsi Halal</span>
+        </div>
+        <div class="fasilitas-item" data-aos="zoom-in" data-delay="240">
+          <i class="fas fa-id-card"></i>
+          <span>Pengurusan Visa</span>
+        </div>
+        <div class="fasilitas-item" data-aos="zoom-in" data-delay="320">
+          <i class="fas fa-user-tie"></i>
+          <span>Tour Leader Profesional</span>
+        </div>
+        <div class="fasilitas-item" data-aos="zoom-in" data-delay="400">
+          <i class="fas fa-bus"></i>
+          <span>Transportasi AC</span>
+        </div>
+        <div class="fasilitas-item" data-aos="zoom-in" data-delay="480">
+          <i class="fas fa-camera"></i>
+          <span>Dokumentasi Perjalanan</span>
+        </div>
+        <div class="fasilitas-item" data-aos="zoom-in" data-delay="560">
+          <i class="fas fa-shield-alt"></i>
+          <span>Asuransi Perjalanan</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TABUNGAN UMRAH -->
+  <section class="tabungan">
+    <div class="container">
+      <div class="tabungan-inner">
+        <div class="tabungan-text" data-aos="fade-right">
+          <div class="section-label">Program Unggulan</div>
+          <h2 class="section-title">Tabungan Umrah</h2>
+          <p>Rencanakan perjalanan ibadah Anda sejak dini. Program tabungan kami:</p>
+          <ul class="tabungan-list">
+            <li><i class="fas fa-check-circle"></i> Bebas Riba</li>
+            <li><i class="fas fa-check-circle"></i> Bebas Multiakad</li>
+            <li><i class="fas fa-check-circle"></i> Bebas Jadwal Keberangkatan</li>
+            <li><i class="fas fa-check-circle"></i> Bebas Risiko</li>
+          </ul>
+          <a href="#kontak" class="btn-primary">Mulai Menabung</a>
+        </div>
+        <div class="tabungan-img" data-aos="fade-left">
+          <div class="kaaba-illustration">
+            <div class="kaaba-wrap">
+              <div class="kaaba-glow"></div>
+              <i class="fas fa-kaaba"></i>
+            </div>
+            <p>Perjalanan Suci Menanti</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERI -->
+  <section class="galeri" id="galeri">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Dokumentasi</div>
+        <h2 class="section-title">Galeri Perjalanan</h2>
+      </div>
+      <div class="galeri-grid" id="galeriGrid">
+        <!-- Galeri items injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONI -->
+  <section class="testimoni" id="testimoni">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Apa Kata Mereka</div>
+        <h2 class="section-title">Testimoni Jamaah</h2>
+      </div>
+      <div class="testimoni-slider" id="testimoniSlider">
+        <div class="testimoni-track" id="testimoniTrack">
+          <!-- Injected by JS -->
+        </div>
+      </div>
+      <div class="slider-dots" id="sliderDots"></div>
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section class="kontak" id="kontak">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Hubungi Kami</div>
+        <h2 class="section-title">Konsultasi Gratis</h2>
+        <p class="section-desc">Tim kami siap membantu Anda merencanakan perjalanan ibadah terbaik</p>
+      </div>
+      <div class="kontak-grid">
+        <div class="kontak-info" data-aos="fade-right">
+          <div class="info-item">
+            <div class="info-icon"><i class="fab fa-whatsapp"></i></div>
+            <div>
+              <h4>WhatsApp</h4>
+              <a href="https://wa.me/6281234567890" target="_blank">+62 812-3456-7890</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:info@lagenzytravel.com">info@lagenzytravel.com</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4>Alamat</h4>
+              <p>Makassar, Sulawesi Selatan, Indonesia</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h4>Jam Operasional</h4>
+              <p>Senin – Jumat, 08.00 – 17.00 WITA</p>
+            </div>
+          </div>
+          <div class="sosmed-links">
+            <a href="#" class="sosmed-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="sosmed-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="sosmed-link"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="sosmed-link"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="kontak-form" data-aos="fade-left">
+          <div class="form-group">
+            <label>Nama Lengkap</label>
+            <input type="text" placeholder="Masukkan nama Anda" id="formNama" />
+          </div>
+          <div class="form-group">
+            <label>Nomor WhatsApp</label>
+            <input type="tel" placeholder="08xxxxxxxxxx" id="formWa" />
+          </div>
+          <div class="form-group">
+            <label>Paket yang Diminati</label>
+            <select id="formPaket">
+              <option value="">Pilih Paket</option>
+              <optgroup label="🕋 Ibadah">
+                <option>Paket Umrah Reguler</option>
+                <option>Paket Umrah Plus</option>
+                <option>Paket Umrah Ramadhan</option>
+                <option>Paket Haji Plus</option>
+                <option>Paket Haji Furoda</option>
+                <option>Tabungan Umrah</option>
+              </optgroup>
+              <optgroup label="🌴 Wisata Domestik">
+                <option>Wisata Bali</option>
+                <option>Wisata Labuan Bajo</option>
+                <option>Wisata Raja Ampat</option>
+                <option>Wisata Yogyakarta</option>
+                <option>Wisata Lombok</option>
+              </optgroup>
+              <optgroup label="✈️ Wisata Internasional">
+                <option>Tour Turki</option>
+                <option>Tour Jepang</option>
+                <option>Tour Eropa</option>
+                <option>Tour Korea Selatan</option>
+                <option>Tour Dubai & Abu Dhabi</option>
+                <option>Tour Malaysia & Singapura</option>
+              </optgroup>
+              <optgroup label="🏢 Korporat">
+                <option>Paket Tour Korporat / Instansi</option>
+                <option>Paket Wisata Sekolah</option>
+              </optgroup>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Pesan</label>
+            <textarea rows="4" placeholder="Pertanyaan atau kebutuhan Anda..." id="formPesan"></textarea>
+          </div>
+          <button class="btn-primary full" id="btnKirim">
+            <i class="fab fa-whatsapp"></i> Kirim via WhatsApp
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="logo.jpeg" alt="LA Genzy Travel" class="footer-logo" />
+          <p>Mitra terpercaya perjalanan Haji, Umrah & Wisata Anda — domestik maupun mancanegara — dengan pelayanan amanah dan profesional.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Layanan</h4>
+          <ul>
+            <li><a href="#paket-umrah">Paket Umrah</a></li>
+            <li><a href="#paket-haji">Paket Haji</a></li>
+            <li><a href="#paket-wisata">Wisata Domestik</a></li>
+            <li><a href="#paket-wisata">Wisata Internasional</a></li>
+            <li><a href="#paket-wisata">Tour Korporat</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Informasi</h4>
+          <ul>
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li><a href="#fasilitas">Fasilitas</a></li>
+            <li><a href="#galeri">Galeri</a></li>
+            <li><a href="#kontak">Hubungi Kami</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kontak</h4>
+          <ul class="footer-contact">
+            <li><i class="fab fa-whatsapp"></i> +62 812-3456-7890</li>
+            <li><i class="fas fa-envelope"></i> info@lagenzytravel.com</li>
+            <li><i class="fas fa-map-marker-alt"></i> Makassar, Sulawesi Selatan</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 LA Genzy Travel. All rights reserved. | Haji · Umrah · Wisata Domestik & Mancanegara</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOATING -->
+  <a href="https://wa.me/6281234567890" target="_blank" class="wa-float" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- BACK TO TOP -->
+  <button class="back-top" id="backTop" aria-label="Kembali ke atas">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
